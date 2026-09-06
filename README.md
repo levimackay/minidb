@@ -18,7 +18,7 @@ backed by a single `.db` file on disk, organized into fixed size pages holding a
 
 ## Where it's at
 
-Scaffolding is done: the full 7-phase roadmap, teaching docs for every phase, and the Phase 0 stub files with signatures and tests are written and committed. No implementation code yet, next up is Phase 0 itself: binary file I/O and serialization.
+Scaffolding is done: the full 7-phase roadmap, teaching docs for every phase, and the Phase 0 and Phase 1 stub files with signatures, tests, and reference solutions are written and committed. No implementation code yet, next up is Phase 0 itself: binary file I/O and serialization.
 
 ## The rule I hold myself to
 
