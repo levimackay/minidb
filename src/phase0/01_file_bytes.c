@@ -6,13 +6,18 @@
 
 bool write_file(const char *path, const uint8_t *buf, size_t n)
 {
-    /* TODO(you):
-     * 1. fopen(path, "wb") — binary write mode; NULL means failure.
-     * 2. fwrite the n bytes; check the returned count equals n.
-     * 3. fclose (check it too — buffered bytes are flushed here).
-     */
-    (void)path; (void)buf; (void)n;
-    return false;
+    FILE *f = fopen(path, "wb");
+    if (f == NULL){
+        return false;
+    }
+    if (fwrite(buf, 1, n, f) != n){
+        fclose(f);
+        return false;
+    }
+    if (fclose(f) != 0){
+        return false;
+    }
+    return true;
 }
 
 long read_file(const char *path, uint8_t *buf, size_t max)
