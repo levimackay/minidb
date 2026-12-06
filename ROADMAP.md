@@ -19,7 +19,6 @@ Total: roughly 43–65 hours. Phases 0–1 are fully scaffolded (stubs + tests +
 reference). Scaffolding for later phases is created when you get there.
 
 Prerequisite: basic C — variables, functions, pointers, structs, `malloc`/
-`free`, compiling with `cc`, and a Makefile. The tinylang project's Phase 0
-(`~/Developer/tinylang`) covers exactly that; do it first if C itself is still
-new. This project's Phase 0 assumes that baseline and adds only what tinylang
-doesn't: binary file I/O, byte-level serialization, and hex-dump debugging.
+`free`, compiling with `cc`, and a Makefile. This project's Phase 0 assumes
+that baseline and adds binary file I/O, byte-level serialization, and hex-dump
+debugging on top of it.
